@@ -2,6 +2,11 @@
   "expo": {
     "name": "atvd13",
     "slug": "atvd13",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "7c46b1a3-0415-48d5-b4f3-5f1227a844b0"
+      }
+    }
   }
 }
